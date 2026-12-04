@@ -7,3 +7,5 @@ print('toinen muokkaus')
 # kolmas fiitsuriin
 # masteriin kommentti
 # masteriin muutos forest-branchin luomisen jälkeen
+# viskattu GitProjekti2-folderiin ja uuteen gitgat-github-repoon
+
